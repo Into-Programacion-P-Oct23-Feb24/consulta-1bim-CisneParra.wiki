@@ -7,3 +7,13 @@ esta variable es inicializada dentro del mismo input poniendo como ejemplo:
 edad = int("Por favor, ingresa tu edad: ")
 Esta variable también puede ser presentada en pantalla de la siguiente manera:
 print("Tu edad ingresada es de ,", edad)
+
+
+
+
+
+
+
+
+Información sacada de:
+https://docs.python.org/es/3/tutorial/
